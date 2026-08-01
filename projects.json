@@ -1,4 +1,28 @@
-[
+[{
+    "name": "GABA - User search",
+    "description": "Test assignment",
+    "task": "",
+    "date": ["9.03.2026", "10.03.2026"],
+    "deploy": "https://gaba-test-assignment.netlify.app/",
+    "github": "https://github.com/SavitskayaKseniya22/test-gaba",
+    "instruments": [
+      "typescript",
+      "eslint",
+      "prettier",
+      "react-hook-form",
+      "vite",
+      "react",
+      "tailwindcss"
+    ],
+    "preview": "https://private-user-images.githubusercontent.com/77901301/560564347-85c4643b-a8fe-427d-8b26-a045b717f12f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU2MTEyNDIsIm5iZiI6MTc4NTYxMDk0MiwicGF0aCI6Ii83NzkwMTMwMS81NjA1NjQzNDctODVjNDY0M2ItYThmZS00MjdkLThiMjYtYTA0NWI3MTdmMTJmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODAxVDE5MDIyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY0YWY1NzdhMDJiZjNlNmY1ODZmYjBiNmUzZmM0Mzg2MjJmZGM2ZWZkYmQxNTVkOTExNTAyODJmZDEyNmUyYzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.StziWVZl9ps32FKue_AoPYiURpUmwaB-F5m8bBT9joM",
+    "complexity": 1,
+    "features": [
+      "pagination",
+      "user search",
+      "mobile layout"
+    ],
+    "isItReady": true
+  },
   {
     "name": "Fallout minesweeper",
     "description": "Minesweeper is a logic puzzle video game. Style - Fallout - popular video game",
