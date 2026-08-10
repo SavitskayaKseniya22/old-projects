@@ -89,7 +89,7 @@
     "name": "Logi mouse",
     "description": "Logitech mouse advertising landing page",
     "task": "",
-    "date": ["08.03.2021", "15.03.2021"],
+    "date": ["25.01.2024", "05.02.2024"],
     "deploy": "https://logi-mouse.vercel.app",
     "github": "https://github.com/SavitskayaKseniya22/Logi_mouse",
     "preview": "https://raw.githubusercontent.com/SavitskayaKseniya22/projects-photos/main/photos/logi-mouse/preview.png",
@@ -206,7 +206,7 @@
     "name": "Technomart",
     "description": "Landing page for Technomart store",
     "task": "",
-    "date": ["01.03.2021", "8.03.2021"],
+    "date": ["28.01.2024", "06.02.2024"],
 
     "deploy": "https://technomart-omega.vercel.app/",
     "github": "https://github.com/SavitskayaKseniya22/Technomart",
@@ -330,7 +330,7 @@
     "name": "Christmas tree",
     "description": "An application that will allow you to select New Year's decorations and decorate the Christmas tree with the selected toys.",
     "task": "https://github.com/rolling-scopes-school/tasks/blob/master/tasks/christmas-task/christmas-task.md",
-    "date": ["10.12.2021", "10.01.2022"],
+    "date": ["01.02.2024", "28.02.2024"],
     "deploy": "https://christmas-tree-xi.vercel.app/",
     "github": "https://github.com/SavitskayaKseniya22/christmas-tree",
     "instruments": [
